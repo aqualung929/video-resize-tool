@@ -1,0 +1,13 @@
+.spectra/
+openspec/.vector-search.db*
+
+# PyInstaller 產生的大型檔案（不上傳）
+dist/
+build/
+ffmpeg/
+*.spec.bak
+
+# Python 快取
+__pycache__/
+*.pyc
+*.pyo
